@@ -1,36 +1,40 @@
 # Kateryna Lysytsyna
 
-**MS Data Science @ Northeastern University**  
-Data Analytics · Statistical Modeling · Data Engineering · Applied Machine Learning
+**M.S. in Data Science | Northeastern University (December 2026)**  
+Machine Learning · Data Science · Data Engineering
 
-Background in education and linguistics. I enjoy working with real-world data from raw data preparation through analysis, modeling, and visualization.
+Hands-on experience in predictive modeling, natural language processing, statistical analysis, and end-to-end data pipelines. Interested in solving real-world problems through data across finance, sustainability, and social issues.
 
 ## Featured Projects
 
-| Project | Focus | Tech |
+### Machine Learning & AI
+
+| Project | Focus | Technologies |
 | --- | --- | --- |
-| [**Stroke Treatment Outcomes**](https://github.com/lysytsyna-k/stroke-treatment-outcomes) | Randomized clinical trial analysis, treatment effects, factorial interactions, statistical modeling | R · Statistics · Tableau |
-| [**Expense Analytics Pipeline**](https://github.com/lysytsyna-k/expense-analytics-pipeline) | End-to-end analytics pipeline from raw files to databases and BI reporting | Python · SQL · MySQL · MongoDB · Power BI |
-| [**Clinical Trial Eligibility NER**](https://github.com/lysytsyna-k/NER_Clinical_Trial_Eligibility) | NER for clinical-trial eligibility criteria, LLM evaluation, and error analysis | Python · NLP · LLMs |
+| [**Mutual Fund Outflow Prediction**](https://github.com/lysytsyna-k/mutual-fund-outflow-prediction) (private) | Predictive modeling, feature engineering, chronological validation | Python · SQL · DuckDB · scikit-learn |
+| [**Clinical Trial Eligibility NER**](https://github.com/lysytsyna-k/NER_Clinical_Trial_Eligibility) | Named entity recognition, LLM evaluation, error analysis | Python · NLP · LLMs |
+| [**Robust Lane Detection**](https://github.com/lysytsyna-k/Robust_Lane_Detection) | Computer vision, semantic segmentation, deep learning | Python · PyTorch · CNN · U-Net |
 
-## Tools
+### Data Science & Statistical Analysis
 
-**Languages:** Python · R · SQL  
-**Data:** MySQL · SQLite · MongoDB · Snowflake  
-**Visualization:** Power BI · Tableau  
-**Other:** Git · GitHub
+| Project | Focus | Technologies |
+| --- | --- | --- |
+| [**Boston Office Building Decarbonization**](https://github.com/lysytsyna-k/BERDO) | Retrofit cost optimization, emissions analysis, Monte Carlo simulation | Python · SQL · Polars · DuckDB · dbt |
+| [**Stroke Treatment Outcomes**](https://github.com/lysytsyna-k/stroke-treatment-outcomes) | Clinical trial analysis, treatment effects, statistical inference | R · tidyverse · ggplot2 |
 
-<!--
-**lysytsyna-k/lysytsyna-k** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Data Engineering & Business Intelligence
 
-Here are some ideas to get you started:
+| Project | Focus | Technologies |
+| --- | --- | --- |
+| [**Expense Analytics Pipeline**](https://github.com/lysytsyna-k/expense-analytics-pipeline) | End-to-end ETL, dimensional modeling, financial reporting | Python · SQL · SQLite · MySQL · MongoDB · R · Power BI |
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Technical Skills
+
+**Programming:** Python · SQL · R  
+**Machine Learning & AI:** scikit-learn · PyTorch · Predictive Modeling · NLP · LLM Evaluation · Computer Vision  
+**Data Processing:** pandas · NumPy · Polars · tidyverse  
+**Data Engineering:** DuckDB · MySQL · SQLite · MongoDB · dbt (project experience) · ETL · Data Modeling · Data Validation  
+**Statistical Methods:** Statistical Inference · Hypothesis Testing · Monte Carlo Simulation  
+**BI & Visualization:** Power BI · Tableau (foundational) · DAX · Matplotlib · Seaborn · ggplot2  
+**Cloud & Data Warehousing:** AWS (academic experience) · Snowflake (foundational)  
+**Development Tools:** Git · GitHub · marimo · Jupyter · VS Code
